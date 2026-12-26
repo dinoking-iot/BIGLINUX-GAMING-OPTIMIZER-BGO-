@@ -1,11 +1,16 @@
-🚀 BIGLINUX GAMING OPTIMIZER — BIẾN LINUX THÀNH CỖ MÁY CHIẾN GAME ĐỈNH CAO CHỈ VỚI 1 LỆNH!
+# 🚀 BIGLINUX GAMING OPTIMIZER — BIẾN LINUX THÀNH CỖ MÁY CHIẾN GAME ĐỈNH CAO CHỈ VỚI 1 LỆNH!
 
-BIGLINUX GAMING OPTIMIZER — TURN YOUR LINUX INTO AN ULTIMATE GAMING RIG IN ONE COMMAND!
+> BIGLINUX GAMING OPTIMIZER — TURN YOUR LINUX INTO AN ULTIMATE GAMING RIG IN ONE COMMAND!
 
-Bạn mới chuyển sang Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) và đau đầu vì cấu hình driver, cài đặt thư viện DirectX, .NET, hay giật lag khi chơi game? BigLinux Gaming Optimizer chính là giải pháp tự động hóa toàn diện dành cho bạn! [1]
-Just switched to Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) and tired of manually configuring drivers, missing DirectX/.NET libraries, or dealing with gaming stutter? BigLinux Gaming Optimizer is the all-in-one automation suite built for you! 
+> Bạn mới chuyển sang Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) và đau đầu vì cấu hình driver, cài đặt thư viện DirectX, .NET, hay giật lag khi chơi game? BigLinux Gaming Optimizer chính là giải pháp tự động hóa toàn diện dành cho bạn!
+
+> Just switched to Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) and tired of manually configuring drivers, missing DirectX/.NET libraries, or dealing with gaming stutter? BigLinux Gaming Optimizer is the all-in-one automation suite built for you! 
+
+---
 
 🔥 TÍNH NĂNG NỔI BẬT / KEY FEATURES
+
+---
 
 ✅ Hỗ trợ đa nền tảng (Multi-Distro Support): Hoạt động mượt mà trên BigLinux, Arch Linux, Manjaro, Debian, Ubuntu, Fedora và các bản phân phối phái sinh.
 
@@ -23,7 +28,11 @@ Just switched to Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) and tired of
 
 ✅ An toàn tuyệt đối với Rollback (Safe & Reversible): Tích hợp chế độ kiểm tra trạng thái (--status) và hoàn nguyên hệ thống (--rollback) bất cứ lúc nào nếu muốn quay về mặc định. 
 
+---
+
 💻 HƯỚNG DẪN SỬ DỤNG NHANH / QUICK USAGE
+
+---
 
 1. Cài đặt và tối ưu hóa toàn diện (Full Automated Optimization):
    
@@ -49,6 +58,8 @@ sudo ./biglinux_gaming_optimizer.sh --rollback
 ```
 
 💡 Lưu ý / Note: Sau khi hoàn tất quá trình tối ưu hóa, hãy khởi động lại máy tính để nạp đầy đủ các module kernel và thông số hệ thống mới nhất. 
+
+---
 
 Download
 
