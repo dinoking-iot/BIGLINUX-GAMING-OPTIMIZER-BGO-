@@ -1,6 +1,4 @@
-# 🚀 BIGLINUX GAMING OPTIMIZER — BIẾN LINUX THÀNH CỖ MÁY CHIẾN GAME ĐỈNH CAO CHỈ VỚI 1 LỆNH!
-
-> BIGLINUX GAMING OPTIMIZER — TURN YOUR LINUX INTO AN ULTIMATE GAMING RIG IN ONE COMMAND!
+# 🚀 BIGLINUX GAMING OPTIMIZER — BIẾN LINUX THÀNH CỖ MÁY CHIẾN GAME ĐỈNH CAO CHỈ VỚI 1 LỆNH! / BIGLINUX GAMING OPTIMIZER — TURN YOUR LINUX INTO AN ULTIMATE GAMING RIG IN ONE COMMAND!
 
 > Bạn mới chuyển sang Linux (BigLinux, Arch, Manjaro, Ubuntu, Fedora...) và đau đầu vì cấu hình driver, cài đặt thư viện DirectX, .NET, hay giật lag khi chơi game? BigLinux Gaming Optimizer chính là giải pháp tự động hóa toàn diện dành cho bạn!
 
