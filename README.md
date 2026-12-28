@@ -3,7 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-Linux_Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Core-Bash_Script_%2B_Wine_WOW64-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Core" />
-<img src="https://img.shields.io/badge/Version-v1.1.0-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/github/v/release/dinoking-iot/biglinux-gaming-optimizer-bgo-?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
 <img src="https://img.shields.io/badge/Graphics-Vulkan_32%2F64--bit-brightgreen?style=for-the-badge" alt="Graphics" />
 <img src="https://img.shields.io/badge/Safety-Rollback_Supported-orange?style=for-the-badge" alt="Safety" />
 </p>
